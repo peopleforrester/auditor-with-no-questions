@@ -108,3 +108,5 @@ temp/
 *.tmp
 *.bak
 staging.plan
+
+.claude-history/
